@@ -10,10 +10,10 @@
 
 ---
 
-### Currently Building
+#### Currently Building
 - **ArtRealm** — Spatial art discovery gallery built with Three.js and React Three Fiber
 - **AI Interaction Lab** — Prototypes and taxonomy for Human-AI Interaction
 - **Design Experiments** — Kinetic typography and tactile micro-interactions
 
-### Connect
+#### Connect
 - **Portfolio:** [jyothsna.xyz](https://jyothsna.xyz)
