@@ -1,13 +1,6 @@
 <svg width="840" height="220" viewBox="0 0 840 220" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     
-    <filter id="paperGrain" x="0%" y="0%" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" result="noise" />
-      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.035 0" />
-      <feComposite in2="SourceGraphic" operator="in" />
-    </filter>
-
-    
     <filter id="pencil" x="-10%" y="-10%" width="120%" height="120%">
       <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="3" result="noise" />
       <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.8" xChannelSelector="R" yChannelSelector="G" />
@@ -39,15 +32,15 @@
   <style>
     /* Very Gentle Breeze Sway on the 3 Hanging Strings */
     .string-1 {
-      transform-origin: 695px 0px;
+      transform-origin: 705px 0px;
       animation: gentleSway 7s ease-in-out infinite;
     }
     .string-2 {
-      transform-origin: 727px 0px;
+      transform-origin: 737px 0px;
       animation: gentleSway 8.2s ease-in-out infinite 0.6s;
     }
     .string-3 {
-      transform-origin: 759px 0px;
+      transform-origin: 769px 0px;
       animation: gentleSway 7.6s ease-in-out infinite 1.2s;
     }
 
@@ -56,42 +49,42 @@
       50% { transform: rotate(1.4deg); }
     }
 
+    /* Reduced, Understated Monospace Title */
     .name-text {
-      font-family: Georgia, 'Times New Roman', serif;
-      font-size: 25px;
-      fill: #2B2623;
-      letter-spacing: 0.5px;
+      font-family: 'Courier New', monospace;
+      font-weight: bold;
+      font-size: 17px;
+      fill: #5C554E;
+      letter-spacing: 1.2px;
     }
+
+    /* Larger, Readable Georgia Serif Description */
     .intro-text {
       font-family: Georgia, 'Times New Roman', serif;
-      font-size: 14.5px;
-      fill: #3F3934;
+      font-size: 16px;
+      fill: #3A342F;
     }
     .em-bold {
       font-weight: bold;
-      fill: #24201D;
+      fill: #1F1B18;
     }
     .em-italic {
       font-style: italic;
-      fill: #5E5549;
+      fill: #594F45;
     }
   </style>
 
   
-  <rect width="840" height="220" rx="14" fill="#FAF9F6" stroke="#EAE6DF" stroke-width="1" />
-  <rect width="840" height="220" rx="14" fill="#000000" filter="url(#paperGrain)" pointer-events="none" />
-
-  
-  <g transform="translate(48, 62)">
+  <g transform="translate(36, 56)">
     <text x="0" y="0" class="name-text">Jyothsna</text>
 
     <text x="0" y="38" class="intro-text">
       As a <tspan class="em-bold">product designer</tspan>, I shape <tspan class="em-italic">quiet, intuitive interfaces</tspan> around how people think and move.
     </text>
-    <text x="0" y="64" class="intro-text">
+    <text x="0" y="66" class="intro-text">
       I focus on turning complex workflows into calm, tactile spaces—where structure feels clear,
     </text>
-    <text x="0" y="90" class="intro-text">
+    <text x="0" y="94" class="intro-text">
       details stay purposeful, and every interaction feels <tspan class="em-bold">natural and unhurried</tspan>.
     </text>
   </g>
@@ -99,37 +92,37 @@
   
   <g filter="url(#pencil)">
     
-    <use href="#pencilSparkle" x="665" y="48" fill="none" stroke="#E87A90" stroke-width="1.2" />
-    <use href="#pencilSparkle" x="792" y="65" fill="none" stroke="#F4A261" stroke-width="1.2" />
-    <circle cx="670" cy="118" r="2" fill="none" stroke="#8B8CE8" stroke-width="1.2" />
-    <circle cx="788" cy="142" r="2.2" fill="none" stroke="#76C7D4" stroke-width="1.2" />
+    <use href="#pencilSparkle" x="676" y="48" fill="none" stroke="#E87A90" stroke-width="1.2" />
+    <use href="#pencilSparkle" x="802" y="65" fill="none" stroke="#F4A261" stroke-width="1.2" />
+    <circle cx="680" cy="118" r="2" fill="none" stroke="#8B8CE8" stroke-width="1.2" />
+    <circle cx="798" cy="142" r="2.2" fill="none" stroke="#76C7D4" stroke-width="1.2" />
 
     
     <g class="string-1">
-      <line x1="695" y1="22" x2="695" y2="164" stroke="#5A524C" stroke-width="1.2" stroke-linecap="round" />
-      <use href="#sketchStar" x="695" y="68" fill="url(#coralStar)" fill-opacity="0.72" stroke="#D96B66" stroke-width="1.2" />
-      <use href="#sketchStar" x="695" y="114" fill="url(#tealStar)" fill-opacity="0.65" stroke="#5E9EA8" stroke-width="1.2" />
-      <use href="#sketchStar" x="695" y="160" fill="url(#coralStar)" fill-opacity="0.75" stroke="#E08B5B" stroke-width="1.2" />
-      <circle cx="695" cy="175" r="1.5" fill="#D96B66" />
+      <line x1="705" y1="22" x2="705" y2="164" stroke="#5A524C" stroke-width="1.2" stroke-linecap="round" />
+      <use href="#sketchStar" x="705" y="68" fill="url(#coralStar)" fill-opacity="0.72" stroke="#D96B66" stroke-width="1.2" />
+      <use href="#sketchStar" x="705" y="114" fill="url(#tealStar)" fill-opacity="0.65" stroke="#5E9EA8" stroke-width="1.2" />
+      <use href="#sketchStar" x="705" y="160" fill="url(#coralStar)" fill-opacity="0.75" stroke="#E08B5B" stroke-width="1.2" />
+      <circle cx="705" cy="175" r="1.5" fill="#D96B66" />
     </g>
 
     
     <g class="string-2">
-      <line x1="727" y1="36" x2="727" y2="192" stroke="#5A524C" stroke-width="1.2" stroke-linecap="round" />
-      <use href="#sketchStar" x="727" y="88" fill="url(#periwinkleStar)" fill-opacity="0.72" stroke="#8A6EB8" stroke-width="1.2" />
-      <use href="#sketchStar" x="727" y="138" fill="url(#coralStar)" fill-opacity="0.68" stroke="#D96B66" stroke-width="1.2" />
-      <use href="#sketchStar" x="727" y="188" fill="url(#periwinkleStar)" fill-opacity="0.78" stroke="#7A7BC9" stroke-width="1.2" />
-      <circle cx="725" cy="203" r="1.4" fill="#8A6EB8" />
-      <circle cx="730" cy="206" r="1.2" fill="#E87A90" />
+      <line x1="737" y1="36" x2="737" y2="192" stroke="#5A524C" stroke-width="1.2" stroke-linecap="round" />
+      <use href="#sketchStar" x="737" y="88" fill="url(#periwinkleStar)" fill-opacity="0.72" stroke="#8A6EB8" stroke-width="1.2" />
+      <use href="#sketchStar" x="737" y="138" fill="url(#coralStar)" fill-opacity="0.68" stroke="#D96B66" stroke-width="1.2" />
+      <use href="#sketchStar" x="737" y="188" fill="url(#periwinkleStar)" fill-opacity="0.78" stroke="#7A7BC9" stroke-width="1.2" />
+      <circle cx="735" cy="203" r="1.4" fill="#8A6EB8" />
+      <circle cx="740" cy="206" r="1.2" fill="#E87A90" />
     </g>
 
     
     <g class="string-3">
-      <line x1="759" y1="10" x2="759" y2="172" stroke="#5A524C" stroke-width="1.2" stroke-linecap="round" />
-      <use href="#sketchStar" x="759" y="54" fill="url(#tealStar)" fill-opacity="0.72" stroke="#5E9EA8" stroke-width="1.2" />
-      <use href="#sketchStar" x="759" y="108" fill="url(#periwinkleStar)" fill-opacity="0.68" stroke="#9B6FB0" stroke-width="1.2" />
-      <use href="#sketchStar" x="759" y="168" fill="url(#coralStar)" fill-opacity="0.75" stroke="#E08B5B" stroke-width="1.2" />
-      <circle cx="759" cy="182" r="1.5" fill="#5E9EA8" />
+      <line x1="769" y1="10" x2="769" y2="172" stroke="#5A524C" stroke-width="1.2" stroke-linecap="round" />
+      <use href="#sketchStar" x="769" y="54" fill="url(#tealStar)" fill-opacity="0.72" stroke="#5E9EA8" stroke-width="1.2" />
+      <use href="#sketchStar" x="769" y="108" fill="url(#periwinkleStar)" fill-opacity="0.68" stroke="#9B6FB0" stroke-width="1.2" />
+      <use href="#sketchStar" x="769" y="168" fill="url(#coralStar)" fill-opacity="0.75" stroke="#E08B5B" stroke-width="1.2" />
+      <circle cx="769" cy="182" r="1.5" fill="#5E9EA8" />
     </g>
   </g>
 </svg>
