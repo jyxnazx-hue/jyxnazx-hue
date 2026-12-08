@@ -1,198 +1,135 @@
-<svg width="840" height="460" viewBox="0 0 840 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="840" height="220" viewBox="0 0 840 220" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     
-    <linearGradient id="paperBg" x1="0" y1="0" x2="840" y2="460" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F7F5EA" />
-      <stop offset="55%" stop-color="#EFF3E6" />
-      <stop offset="100%" stop-color="#E6EFEA" />
-    </linearGradient>
-
-    
-    <linearGradient id="glassBell" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.88" />
-      <stop offset="50%" stop-color="#D4EAEF" stop-opacity="0.72" />
-      <stop offset="100%" stop-color="#F6E5DC" stop-opacity="0.78" />
-    </linearGradient>
-
-    
-    <filter id="crayon" x="-5%" y="-5%" width="110%" height="110%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" result="noise" />
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" xChannelSelector="R" yChannelSelector="G" />
+    <filter id="paperGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" result="noise" />
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.035 0" />
+      <feComposite in2="SourceGraphic" operator="in" />
     </filter>
 
     
-    <clipPath id="cardClip">
-      <rect width="840" height="460" rx="22" />
-    </clipPath>
+    <filter id="pencil" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.8" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
 
     
-    <path id="doodleStar" d="M0,-12 C2.8,-5.5 4.8,-4.5 11,-3.8 C6.5,1 6.5,2.8 8.5,9.5 C2.8,5.8 1,5.8 -4.8,9.5 C-2.8,2.8 -2.8,1 -8.5,-3.8 C-1.8,-4.5 0,-5.5 0,-12 Z" />
+    <linearGradient id="coralStar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F79489" />
+      <stop offset="100%" stop-color="#F9B472" />
+    </linearGradient>
+
+    <linearGradient id="periwinkleStar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2849E" />
+      <stop offset="100%" stop-color="#8B8CE8" />
+    </linearGradient>
+
+    <linearGradient id="tealStar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#76C7D4" />
+      <stop offset="100%" stop-color="#F6D57E" />
+    </linearGradient>
+
+    
+    <polygon id="sketchStar" points="0,-10 2.6,-3.2 9.8,-2.8 4.2,1.8 6.1,8.8 0,4.8 -6.1,8.8 -4.2,1.8 -9.8,-2.8 -2.6,-3.2" />
+
+    
+    <path id="pencilSparkle" d="M0,-7 L1.2,-1.2 L7,0 L1.2,1.2 L0,7 L-1.2,1.2 L-7,0 L-1.2,-1.2 Z" />
   </defs>
 
   <style>
-    /* Smooth Bottom Cloud-Wave Drift (Borderless, Higher Bank) */
-    .wave-back {
-      animation: waveDrift1 16s ease-in-out infinite;
+    /* Very Gentle Breeze Sway on the 3 Hanging Strings */
+    .string-1 {
+      transform-origin: 695px 0px;
+      animation: gentleSway 7s ease-in-out infinite;
     }
-    .wave-front {
-      animation: waveDrift2 12s ease-in-out infinite;
+    .string-2 {
+      transform-origin: 727px 0px;
+      animation: gentleSway 8.2s ease-in-out infinite 0.6s;
     }
-    @keyframes waveDrift1 {
-      0%, 100% { transform: translateX(0px) translateY(0px); }
-      50% { transform: translateX(-38px) translateY(-4px); }
-    }
-    @keyframes waveDrift2 {
-      0%, 100% { transform: translateX(-28px) translateY(0px); }
-      50% { transform: translateX(22px) translateY(3px); }
+    .string-3 {
+      transform-origin: 759px 0px;
+      animation: gentleSway 7.6s ease-in-out infinite 1.2s;
     }
 
-    /* Unified Pendulum Sway (Bells + Attached Star Garland Move Together) */
-    .chime-top {
-      transform-origin: 675px 0px;
-      animation: swaySlow 7.5s ease-in-out infinite;
-    }
-    .chime-mid {
-      transform-origin: 668px 112px;
-      animation: swaySlow 7.5s ease-in-out infinite 0.35s;
-    }
-    .chime-low {
-      transform-origin: 664px 235px;
-      animation: swaySlow 7.5s ease-in-out infinite 0.7s;
+    @keyframes gentleSway {
+      0%, 100% { transform: rotate(-1.2deg); }
+      50% { transform: rotate(1.4deg); }
     }
 
-    @keyframes swaySlow {
-      0%, 100% { transform: rotate(-1.5deg); }
-      50% { transform: rotate(1.8deg); }
-    }
-
-    .title-serif {
+    .name-text {
       font-family: Georgia, 'Times New Roman', serif;
-      font-size: 29px;
-      fill: #4A3F35;
-      letter-spacing: 0.7px;
+      font-size: 25px;
+      fill: #2B2623;
+      letter-spacing: 0.5px;
     }
-    .sub-italic {
+    .intro-text {
       font-family: Georgia, 'Times New Roman', serif;
-      font-style: italic;
       font-size: 14.5px;
-      fill: #7B7468;
-      letter-spacing: 0.5px;
+      fill: #3F3934;
     }
-    .poem-line {
-      font-family: Georgia, 'Times New Roman', serif;
-      font-style: italic;
-      font-size: 15.5px;
-      fill: #4F463C;
-    }
-    .footer-note {
-      font-family: 'Courier New', monospace;
+    .em-bold {
       font-weight: bold;
-      font-size: 12px;
-      fill: #4E5E53;
-      letter-spacing: 0.5px;
+      fill: #24201D;
     }
-    .footer-sep {
-      font-family: 'Courier New', monospace;
-      font-size: 12px;
-      fill: #9AA89D;
+    .em-italic {
+      font-style: italic;
+      fill: #5E5549;
     }
   </style>
 
-  <g clip-path="url(#cardClip)">
+  
+  <rect width="840" height="220" rx="14" fill="#FAF9F6" stroke="#EAE6DF" stroke-width="1" />
+  <rect width="840" height="220" rx="14" fill="#000000" filter="url(#paperGrain)" pointer-events="none" />
+
+  
+  <g transform="translate(48, 62)">
+    <text x="0" y="0" class="name-text">Jyothsna</text>
+
+    <text x="0" y="38" class="intro-text">
+      As a <tspan class="em-bold">product designer</tspan>, I shape <tspan class="em-italic">quiet, intuitive interfaces</tspan> around how people think and move.
+    </text>
+    <text x="0" y="64" class="intro-text">
+      I focus on turning complex workflows into calm, tactile spaces—where structure feels clear,
+    </text>
+    <text x="0" y="90" class="intro-text">
+      details stay purposeful, and every interaction feels <tspan class="em-bold">natural and unhurried</tspan>.
+    </text>
+  </g>
+
+  
+  <g filter="url(#pencil)">
     
-    <rect width="840" height="460" fill="url(#paperBg)" />
+    <use href="#pencilSparkle" x="665" y="48" fill="none" stroke="#E87A90" stroke-width="1.2" />
+    <use href="#pencilSparkle" x="792" y="65" fill="none" stroke="#F4A261" stroke-width="1.2" />
+    <circle cx="670" cy="118" r="2" fill="none" stroke="#8B8CE8" stroke-width="1.2" />
+    <circle cx="788" cy="142" r="2.2" fill="none" stroke="#76C7D4" stroke-width="1.2" />
 
     
-    <path class="wave-back" d="M-50,348 C25,316 95,320 160,342 C225,310 305,308 375,340 C445,308 525,312 595,342 C665,312 745,316 815,340 C865,324 900,330 940,348 L940,475 L-50,475 Z" fill="#FFFFFF" fill-opacity="0.62" />
-    <path class="wave-front" d="M-50,372 C40,344 115,348 185,370 C255,340 330,344 400,368 C470,338 550,342 620,370 C690,342 770,346 840,370 C885,355 915,360 940,372 L940,475 L-50,475 Z" fill="#FFFDF9" fill-opacity="0.92" />
-
-    
-    <g filter="url(#crayon)" stroke="#6B5E52" stroke-width="1.3" fill="#FFFDF7">
-      <use href="#doodleStar" x="545" y="62" transform="scale(0.78)" />
-      <use href="#doodleStar" x="780" y="132" transform="scale(0.7)" />
-      <circle cx="565" cy="142" r="2.2" fill="#9BB5A6" stroke="none" />
-      <circle cx="768" cy="235" r="2.5" fill="#E6B8A2" stroke="none" />
+    <g class="string-1">
+      <line x1="695" y1="22" x2="695" y2="164" stroke="#5A524C" stroke-width="1.2" stroke-linecap="round" />
+      <use href="#sketchStar" x="695" y="68" fill="url(#coralStar)" fill-opacity="0.72" stroke="#D96B66" stroke-width="1.2" />
+      <use href="#sketchStar" x="695" y="114" fill="url(#tealStar)" fill-opacity="0.65" stroke="#5E9EA8" stroke-width="1.2" />
+      <use href="#sketchStar" x="695" y="160" fill="url(#coralStar)" fill-opacity="0.75" stroke="#E08B5B" stroke-width="1.2" />
+      <circle cx="695" cy="175" r="1.5" fill="#D96B66" />
     </g>
 
     
-    <g transform="translate(58, 72)">
-      <text x="0" y="0" class="title-serif">Jyothsna</text>
-
-      
-      <text x="0" y="36" class="sub-italic">product designer  ·  spatial prototyper  ·  curious mind</text>
-      <path d="M0,51 Q115,48 235,51 T360,50" stroke="#9AA89D" stroke-width="1.5" stroke-linecap="round" fill="none" filter="url(#crayon)" />
-
-      
-      <text x="0" y="92" class="poem-line">I started by sketching worlds on paper—drawn to classical canvases,</text>
-      <text x="0" y="118" class="poem-line">quiet stories, and the way a well-lit room makes you pause.</text>
-
-      <text x="0" y="156" class="poem-line">Now I shape that same stillness in code: building spatial art galleries,</text>
-      <text x="0" y="182" class="poem-line">studying how humans and intelligent systems think side by side,</text>
-      <text x="0" y="208" class="poem-line">and slowly teaching myself the mathematics behind it all.</text>
-
-      <text x="0" y="246" class="poem-line">Everything here is a small notebook page from that journey.</text>
-
-      
-      <text x="0" y="324" class="footer-note">
-        ✦ jyothsna.xyz <tspan class="footer-sep"> | </tspan> artrealm <tspan class="footer-sep"> | </tspan> ai-interaction-lab <tspan class="footer-sep"> | </tspan> repositories
-      </text>
+    <g class="string-2">
+      <line x1="727" y1="36" x2="727" y2="192" stroke="#5A524C" stroke-width="1.2" stroke-linecap="round" />
+      <use href="#sketchStar" x="727" y="88" fill="url(#periwinkleStar)" fill-opacity="0.72" stroke="#8A6EB8" stroke-width="1.2" />
+      <use href="#sketchStar" x="727" y="138" fill="url(#coralStar)" fill-opacity="0.68" stroke="#D96B66" stroke-width="1.2" />
+      <use href="#sketchStar" x="727" y="188" fill="url(#periwinkleStar)" fill-opacity="0.78" stroke="#7A7BC9" stroke-width="1.2" />
+      <circle cx="725" cy="203" r="1.4" fill="#8A6EB8" />
+      <circle cx="730" cy="206" r="1.2" fill="#E87A90" />
     </g>
 
     
-    <g filter="url(#crayon)">
-      
-      <line x1="675" y1="-5" x2="675" y2="26" stroke="#6B5E52" stroke-width="1.6" />
-
-      
-      <g class="chime-top">
-        <circle cx="675" cy="26" r="4" fill="#D4EAEF" stroke="#6B5E52" stroke-width="1.4" />
-        <path d="M645,86 C645,44 660,30 675,30 C690,30 705,44 705,86 Q675,95 645,86 Z" fill="url(#glassBell)" stroke="#6B5E52" stroke-width="1.6" />
-        <path d="M663,34 C660,55 659,72 660,88" stroke="#6B5E52" stroke-width="1.1" />
-        <path d="M687,34 C690,55 691,72 690,88" stroke="#6B5E52" stroke-width="1.1" />
-        <ellipse cx="675" cy="86" rx="30" ry="5" fill="none" stroke="#6B5E52" stroke-width="1.3" />
-
-        
-        <path d="M664,88 C632,108 614,132 612,158" stroke="#85968A" stroke-width="1.3" fill="none" />
-        <use href="#doodleStar" x="635" y="108" fill="#FFFDF7" stroke="#6B5E52" stroke-width="1.4" />
-        <use href="#doodleStar" x="612" y="156" fill="#F9EFEA" stroke="#6B5E52" stroke-width="1.4" />
-
-        
-        <line x1="673" y1="86" x2="668" y2="128" stroke="#6B5E52" stroke-width="1.4" />
-
-        
-        <g class="chime-mid">
-          <circle cx="668" cy="128" r="4.5" fill="#D4EAEF" stroke="#6B5E52" stroke-width="1.4" />
-          <path d="M628,205 C628,150 648,133 668,133 C688,133 708,150 708,205 Q668,216 628,205 Z" fill="url(#glassBell)" stroke="#6B5E52" stroke-width="1.7" />
-          <path d="M652,138 C648,165 647,188 648,208" stroke="#6B5E52" stroke-width="1.1" />
-          <path d="M684,138 C688,165 689,188 688,208" stroke="#6B5E52" stroke-width="1.1" />
-          <ellipse cx="668" cy="205" rx="40" ry="6.5" fill="none" stroke="#6B5E52" stroke-width="1.4" />
-
-          
-          <path d="M614,162 C615,205 634,252 716,284" stroke="#85968A" stroke-width="1.3" fill="none" />
-          <use href="#doodleStar" x="625" y="226" fill="#FFFDF7" stroke="#6B5E52" stroke-width="1.4" />
-          <use href="#doodleStar" x="665" y="262" fill="#EAF4F2" stroke="#6B5E52" stroke-width="1.4" />
-          <use href="#doodleStar" x="716" y="284" fill="#FFFDF7" stroke="#6B5E52" stroke-width="1.4" />
-
-          
-          <line x1="668" y1="205" x2="664" y2="255" stroke="#6B5E52" stroke-width="1.4" />
-
-          
-          <g class="chime-low">
-            <circle cx="664" cy="255" r="4" fill="#D4EAEF" stroke="#6B5E52" stroke-width="1.4" />
-            <path d="M632,324 C632,276 648,260 664,260 C680,260 696,276 696,324 Q664,334 632,324 Z" fill="url(#glassBell)" stroke="#6B5E52" stroke-width="1.6" />
-            <path d="M652,264 C649,288 648,308 649,327" stroke="#6B5E52" stroke-width="1.1" />
-            <path d="M676,264 C679,288 680,308 679,327" stroke="#6B5E52" stroke-width="1.1" />
-            <ellipse cx="664" cy="324" rx="32" ry="5.5" fill="none" stroke="#6B5E52" stroke-width="1.3" />
-
-            
-            <circle cx="664" cy="332" r="3.5" fill="#D4EAEF" stroke="#6B5E52" stroke-width="1.3" />
-            <line x1="664" y1="335" x2="664" y2="364" stroke="#6B5E52" stroke-width="1.4" />
-            <polygon points="664,364 680,394 664,432 648,394" fill="url(#glassBell)" stroke="#6B5E52" stroke-width="1.6" />
-            <line x1="664" y1="364" x2="664" y2="432" stroke="#6B5E52" stroke-width="1.1" />
-            <line x1="648" y1="394" x2="680" y2="394" stroke="#6B5E52" stroke-width="1.1" />
-          </g>
-        </g>
-      </g>
+    <g class="string-3">
+      <line x1="759" y1="10" x2="759" y2="172" stroke="#5A524C" stroke-width="1.2" stroke-linecap="round" />
+      <use href="#sketchStar" x="759" y="54" fill="url(#tealStar)" fill-opacity="0.72" stroke="#5E9EA8" stroke-width="1.2" />
+      <use href="#sketchStar" x="759" y="108" fill="url(#periwinkleStar)" fill-opacity="0.68" stroke="#9B6FB0" stroke-width="1.2" />
+      <use href="#sketchStar" x="759" y="168" fill="url(#coralStar)" fill-opacity="0.75" stroke="#E08B5B" stroke-width="1.2" />
+      <circle cx="759" cy="182" r="1.5" fill="#5E9EA8" />
     </g>
   </g>
 </svg>
