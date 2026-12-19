@@ -1,69 +1,17 @@
-<svg width="820" height="86" viewBox="0 0 820 86" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="820" height="36" viewBox="0 0 820 36" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
-    .mono { font-family: 'Courier New', monospace; font-size: 13px; white-space: pre; }
-    .stem-a { animation: sway 4.5s ease-in-out infinite; transform-origin: bottom center; transform-box: fill-box; }
-    .stem-b { animation: sway 5.4s ease-in-out infinite 0.7s; transform-origin: bottom center; transform-box: fill-box; }
-    .stem-c { animation: sway 6.1s ease-in-out infinite 1.4s; transform-origin: bottom center; transform-box: fill-box; }
-    .petal-1 { fill: #E08E9B; animation: fallPetal 7.5s ease-in-out infinite; }
-    .petal-2 { fill: #E6B36A; animation: fallPetal 9s ease-in-out infinite 3s; }
-
-    @keyframes sway {
-      0%, 100% { transform: rotate(-2deg); }
-      50% { transform: rotate(2.5deg); }
+    .mono { font-family: 'Courier New', monospace; font-size: 12px; white-space: pre; letter-spacing: 3px; }
+    .d1 { fill: #9C9286; animation: fadeA 4.5s ease-in-out infinite; }
+    .d2 { fill: #C97C63; animation: fadeB 4.5s ease-in-out infinite; }
+    @keyframes fadeA {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.9; }
     }
-    @keyframes fallPetal {
-      0% { transform: translate(0, 0); opacity: 0; }
-      20% { opacity: 0.9; }
-      80% { opacity: 0.7; }
-      100% { transform: translate(-30px, 34px); opacity: 0; }
+    @keyframes fadeB {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 0.25; }
     }
   </style>
-
-  
-  <text x="380" y="20" class="mono petal-1">*</text>
-  <text x="620" y="24" class="mono petal-2">.</text>
-
-  
-  <g class="stem-a">
-    <text x="58" y="38" class="mono" fill="#E08E9B"> ✿</text>
-    <text x="58" y="51" class="mono" fill="#7D9A7F">\|</text>
-    <text x="58" y="64" class="mono" fill="#6F8C71"> |/</text>
-
-    <text x="302" y="36" class="mono" fill="#D9B45B"> ❀</text>
-    <text x="302" y="49" class="mono" fill="#7D9A7F">\|</text>
-    <text x="302" y="62" class="mono" fill="#6F8C71"> |/</text>
-
-    <text x="562" y="40" class="mono" fill="#9BB1C9"> ✿</text>
-    <text x="562" y="53" class="mono" fill="#7D9A7F">\|</text>
-    <text x="562" y="66" class="mono" fill="#6F8C71"> |/</text>
-  </g>
-
-  <g class="stem-b">
-    <text x="142" y="46" class="mono" fill="#B59BC4"> ❀</text>
-    <text x="142" y="59" class="mono" fill="#7D9A7F"> |/</text>
-    <text x="142" y="72" class="mono" fill="#6F8C71">\|</text>
-
-    <text x="392" y="44" class="mono" fill="#E08E9B"> ✿</text>
-    <text x="392" y="57" class="mono" fill="#7D9A7F">\|</text>
-    <text x="392" y="70" class="mono" fill="#6F8C71"> |</text>
-
-    <text x="648" y="46" class="mono" fill="#D99B82"> ❀</text>
-    <text x="648" y="59" class="mono" fill="#7D9A7F"> |/</text>
-    <text x="648" y="72" class="mono" fill="#6F8C71">\|</text>
-  </g>
-
-  <g class="stem-c">
-    <text x="218" y="52" class="mono" fill="#E6B36A"> *</text>
-    <text x="218" y="65" class="mono" fill="#7D9A7F"> |</text>
-
-    <text x="478" y="38" class="mono" fill="#9BB1C9"> ❀</text>
-    <text x="478" y="51" class="mono" fill="#7D9A7F">\|/</text>
-    <text x="478" y="64" class="mono" fill="#6F8C71"> |</text>
-
-    <text x="720" y="52" class="mono" fill="#B59BC4"> *</text>
-    <text x="720" y="65" class="mono" fill="#7D9A7F"> |</text>
-  </g>
-
-  
-  <text x="0" y="76" class="mono" fill="#8EA691">  ,   ,  ,,   ,   ,,  ,   ,  ,,   ,   ,  ,,   ,   ,,  ,   ,  ,,   ,   ,  ,,   ,   ,,  ,   ,  ,,   ,   </text>
+  <text x="10" y="16" class="mono d1">· : · : + : · : · : + : · : · : + : · : · : + : · : · : + : · : ·</text>
+  <text x="20" y="30" class="mono d2">: · + · : · + · : · + · : · + · : · + · : · + · : · + · : · + · :</text>
 </svg>
