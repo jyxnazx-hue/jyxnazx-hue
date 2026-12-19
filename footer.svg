@@ -1,17 +1,11 @@
-<svg width="820" height="36" viewBox="0 0 820 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="820" height="34" viewBox="0 0 820 34" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
-    .mono { font-family: 'Courier New', monospace; font-size: 12px; white-space: pre; letter-spacing: 3px; }
-    .d1 { fill: #9C9286; animation: fadeA 4.5s ease-in-out infinite; }
-    .d2 { fill: #C97C63; animation: fadeB 4.5s ease-in-out infinite; }
-    @keyframes fadeA {
-      0%, 100% { opacity: 0.35; }
-      50% { opacity: 0.9; }
-    }
-    @keyframes fadeB {
-      0%, 100% { opacity: 0.85; }
-      50% { opacity: 0.25; }
-    }
+    .mono { font-family: 'Courier New', monospace; font-size: 11px; white-space: pre; letter-spacing: 5px; }
+    .a { fill: #A89F95; animation: breatheA 5s ease-in-out infinite; }
+    .b { fill: #C97C63; animation: breatheB 5s ease-in-out infinite; }
+    @keyframes breatheA { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.85; } }
+    @keyframes breatheB { 0%, 100% { opacity: 0.8; } 50% { opacity: 0.2; } }
   </style>
-  <text x="10" y="16" class="mono d1">· : · : + : · : · : + : · : · : + : · : · : + : · : · : + : · : ·</text>
-  <text x="20" y="30" class="mono d2">: · + · : · + · : · + · : · + · : · + · : · + · : · + · : · + · :</text>
+  <text x="12" y="14" class="mono a">· · ⋆ · · · : · · ⋆ · · · : · · ⋆ · · · : · · ⋆ · · · : · · ⋆ ·</text>
+  <text x="24" y="28" class="mono b">: · · · ⋆ · · · : · · · ⋆ · · · : · · · ⋆ · · · : · · · ⋆ · · ·</text>
 </svg>
